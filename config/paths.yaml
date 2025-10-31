@@ -1,0 +1,8 @@
+paths:
+  output_prefix: ./experiments
+  data_prefix: YOUR_DATA_PATH
+  wm_path: null
+  reward_path: null
+  
+common:
+  wandb_project: world-env
